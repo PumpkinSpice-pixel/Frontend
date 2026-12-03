@@ -67,7 +67,10 @@ function selectAnswer(e) {
     startBtn.classList.remove("hide");
   }
   if ((selectedButton.dataset = correct)) {
+    document.getElementById("score").classList.remove("hide");
     score++;
+    currentQuestionIndex++;
+    setNextQuestion();
   }
   document.getElementById("right-answer").innerText = score;
 }

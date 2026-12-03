@@ -63,6 +63,5 @@ body.incorrect {
   font-size: 1.5 rem;
   font-weight: bold;
   padding: 10px 20px;
-  justify-content: center;
-  align-items: center;
+  text-align: center;
 }
