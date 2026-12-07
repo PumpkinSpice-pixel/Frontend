@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokemons</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>Welcome to your personal <span style="color: red;">Poké</span>dex</h1>
+    </div>
+      <div class="search">
+        <label for="Name">Search Pokémon by name or id</label><br>
+        <input type="text" id="Name" placeholder="Enter Pokémon name/id" />
+        <br>
+        <button onclick="fetchData()"> Fetch Pokemon</button>
+      </div>
+      </br>
+      <div class="display">
+        <img src="" alt="Pokemon Sprite" id="SpriteF" style="display: none;">
+        <img src="" alt="Pokemon Sprite" id="SpriteB" style="display: none;">
+        
+      </div><button onclick="switchSprite()" id="sprite">View Shiny</button>
+      <br>
+      <br>
+      <div class="sound">
+        <audio src="" alt="Pokemon Cry" id="Cry" style="display: none;" controls></audio>
+      </div>
+<div class="footer">
+  &#169; PokéAPI<br>
+  Pokémon and Pokémon character names are trademarks of Nintendo
+</div>
+  </body>
+  <script src="script.js"></script>
+</html>
