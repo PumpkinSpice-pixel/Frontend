@@ -13,10 +13,10 @@
     </div>
       <div class="search">
         <label for="Name">Search Pokémon by name or id</label><br>
-        <button onclick="fetchPrev()"> previous</button>
+        <button onclick="fetchPrev()" id="Prev" style="display: none;"> previous</button>
         <input type="number" id="ID" placeholder="Enter Pokémon id" min="1" max="10326" value="0" disabled/>
         <input type="text" id="Name" placeholder="Enter Pokémon name" />
-        <button onclick="fetchNext()">next </button>
+        <button onclick="fetchNext()" id="Next" style="display: none;">next </button>
         <br>
         <button onclick="fetchData()"> Fetch Pokemon</button>
       </div>

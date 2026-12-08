@@ -34,6 +34,18 @@ async function fetchData() {
     if (pokemonID.value === pokemonName.value) {
       pokemonName = document.getElementById("Name").value = data.name;
     }
+    const next = document.getElementById("Next");
+    const prev = document.getElementById("Prev");
+    if (pokemonID.value < 2) {
+      next.style.display = "";
+      prev.style.display = "none";
+    } else if (pokemonID === 10326) {
+      prev.style.display = "";
+      next.style.display = "none";
+    } else {
+      next.style.display = "";
+      prev.style.display = "";
+    }
   } catch (error) {
     console.error(error);
   }
@@ -96,10 +108,28 @@ async function fetchNext() {
   if (pokemonID.value === pokemonName.value) {
     pokemonName = document.getElementById("Name").value = data.name;
   }
+  const next = document.getElementById("Next");
+  const prev = document.getElementById("Prev");
+  if (pokemonID === 10326) {
+    prev.style.display = "";
+    next.style.display = "none";
+  } else {
+    next.style.display = "";
+    prev.style.display = "";
+  }
 }
 async function fetchPrev() {
   let pokemonID = document.getElementById("ID").value;
   let pokemonName = document.getElementById("Name").value;
+  const next = document.getElementById("Next");
+  const prev = document.getElementById("Prev");
+  if (pokemonID.value === 1) {
+    next.style.display = "";
+    prev.style.display = "none";
+  } else {
+    next.style.display = "";
+    prev.style.display = "";
+  }
   pokemonID = Number(pokemonID) - 1;
   let response = await fetch(`https://pokeapi.co/api/v2/pokemon/${pokemonID}`);
   if (!response.ok) {
