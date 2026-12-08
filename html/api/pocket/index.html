@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pokemons</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="https://static.wikia.nocookie.net/pokemon/images/9/96/Beast_Ball_Sun_and_Moon.png/revision/latest?cb=20241008151045" type="image/x-icon">
   </head>
   <body>
     <div class="header">
@@ -12,7 +13,10 @@
     </div>
       <div class="search">
         <label for="Name">Search Pokémon by name or id</label><br>
-        <input type="text" id="Name" placeholder="Enter Pokémon name/id" />
+        <button onclick="fetchPrev()"> previous</button>
+        <input type="number" id="ID" placeholder="Enter Pokémon id" min="1" max="10326" value="0" disabled/>
+        <input type="text" id="Name" placeholder="Enter Pokémon name" />
+        <button onclick="fetchNext()">next </button>
         <br>
         <button onclick="fetchData()"> Fetch Pokemon</button>
       </div>
