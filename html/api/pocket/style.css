@@ -19,6 +19,21 @@ body {
     box-sizing: border-box;
     text-align: center;
   }
+  input[type="number"] {
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 100px;
+    padding: 5px;
+    margin: 8px 0;
+    display: inline-block;
+    box-sizing: border-box;
+    text-align: center;
+    font-weight: bolder;
+  }
+  input[type="number"]:disabled {
+    background-color: white;
+  }
   button {
     background-color: rgb(243, 55, 41);
     color: white;
