@@ -104,10 +104,12 @@ async function fetchNext() {
   const pokemonCry = document.getElementById("Cry");
   pokemonCry.src = data.cries.latest;
   pokemonCry.style.display = "block";
+  sprite.innerText = "View Shiny";
   pokemonID = document.getElementById("ID").value = data.id;
   if (pokemonID.value === pokemonName.value) {
     pokemonName = document.getElementById("Name").value = data.name;
   }
+
   const next = document.getElementById("Next");
   const prev = document.getElementById("Prev");
   if (pokemonID === 10326) {
@@ -147,6 +149,7 @@ async function fetchPrev() {
   const pokemonCry = document.getElementById("Cry");
   pokemonCry.src = data.cries.latest;
   pokemonCry.style.display = "block";
+  sprite.innerText = "View Shiny";
   pokemonID = document.getElementById("ID").value = data.id;
   if (pokemonID.value === pokemonName.value) {
     pokemonName = document.getElementById("Name").value = data.name;
