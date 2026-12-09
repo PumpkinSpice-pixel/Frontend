@@ -1,0 +1,106 @@
+@font-face {
+  src: url("Resources/FreckleFace-Regular.ttf");
+  font-family: Freckles;
+}
+@font-face {
+  src: url("Resources/RubikPuddles-Regular.ttf");
+  font-family: "Rubik Puddles";
+}
+
+header,
+footer,
+nav {
+  background-color: gainsboro;
+  font-family: Georgia, "Times New Roman", Times, serif;
+
+  margin: auto;
+}
+header {
+  font-family: "Rubik Puddles", "Comic Sans MS", cursive, sans-serif;
+  border-bottom: 2px solid gainsboro;
+}
+
+footer {
+  border-top: 2px solid gainsboro;
+  border-radius: 15px 15px 0px 0px;
+}
+
+nav {
+  /* font-family: "Rubik Puddles", "Comic Sans MS", cursive, sans-serif; */
+  border: 2px solid gainsboro;
+  border-radius: 0px 0px 15px 15px;
+}
+
+img {
+  border-radius: 15px;
+  float: left;
+  margin: 0px 10px 0px 10px;
+}
+
+.navbar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+}
+
+.navbar li {
+  float: left;
+  padding: 10px;
+}
+
+.navbar a {
+  color: black;
+  text-decoration: none;
+  padding: 15;
+  display: inline-block;
+}
+
+.navbar a:hover {
+  color: rgb(145, 0, 0);
+  margin: 10px;
+  font-size: 18px;
+  text-transform: uppercase;
+  text-shadow: 3px 3px 2px hsl(0, 100%, 50%);
+}
+
+#head {
+  display: flow-root;
+}
+#body {
+  text-align: center;
+}
+body {
+  background-color: slategray;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: auto;
+}
+audio {
+  position: sticky;
+  top: 0%;
+}
+
+.lyrics {
+  color: rgb(119, 18, 18);
+  font-family: Freckles, "Comic Sans MS", cursive, sans-serif;
+  font-size: 1.5rem;
+  text-shadow:
+    2px 2px 4px black,
+    -2px -2px 4px white;
+}
+
+#verse {
+  color: rgb(136, 4, 4);
+}
+#pre-chorus {
+  color: rgb(136, 42, 4);
+}
+#chorus {
+  color: rgb(177, 182, 50);
+}
+#post-chorus {
+  color: rgb(2, 83, 13);
+}
+#other {
+  color: rgb(255, 255, 255);
+}
